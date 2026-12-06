@@ -1,0 +1,54 @@
+# command = /usr/bin/zsh
+
+font-family = "MesloLGS NF"
+font-size = 19.4
+font-thicken = true
+cursor-style = block
+shell-integration-features = no-cursor
+
+font-feature = -calt
+font-feature = -liga
+font-feature = -dlig
+
+adjust-cell-height = +0%
+adjust-cell-width = -1
+
+window-decoration = none
+
+# Colors (Horizon Dark)
+background = #1c1e26
+foreground = #e0e0e0
+
+# Normal colors
+palette = 0=#16161c
+palette = 1=#e95678
+palette = 2=#29d398
+palette = 3=#fab795
+palette = 4=#26bbd9
+palette = 5=#ee64ac
+palette = 6=#59e1e3
+palette = 7=#d5d8da
+
+# Bright colors
+palette = 8=#5b5858
+palette = 9=#ec6a88
+palette = 10=#3fdaa4
+palette = 11=#fbc3a7
+palette = 12=#3fc4de
+palette = 13=#f075b5
+palette = 14=#6be4e6
+palette = 15=#d5d8da
+
+# Move cursor word by word (Option + Left/Right)
+keybind = alt+left=esc:b
+keybind = alt+right=esc:f
+
+# Move cursor to beginning/end of line (Command + Left/Right)
+keybind = super+left=text:\x01
+keybind = super+right=text:\x05
+
+# Delete word behind cursor (Option + Backspace)
+keybind = alt+backspace=text:\x17
+
+# Delete line behind cursor (Command + Backspace)
+keybind = super+backspace=text:\x15
